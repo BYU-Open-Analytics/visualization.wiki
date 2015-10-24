@@ -9,5 +9,5 @@
     - Consumer secret: `examplesecret`
     - Press "Save Data", then "Launch TP in new window"
 - The dashboards are accessible at
-    - [http://192.168.33.101/dashboard/content_recommender](http://192.192.168.33.101/dashboard/content_recommender)
-    - [http://192.168.33.101/dashboard/student_skills](http://192.192.168.33.101/dashboard/student_skills)
+    - [http://192.168.33.101/dashboard/content_recommender](http://192.168.33.101/dashboard/content_recommender)
+    - [http://192.168.33.101/dashboard/student_skills](http://192.168.33.101/dashboard/student_skills)
