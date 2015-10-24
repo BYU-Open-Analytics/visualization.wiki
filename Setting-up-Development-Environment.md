@@ -3,7 +3,7 @@
 - In the terminal, cd to that directory, which contains `Vagrantfile` from the extracted zip
 - Run `vagrant up` to create the machine, and install the necessary software in it (after the first time, this will simply boot the virtual machine)
 - Run `vagrant ssh` to SSH into the virtual machine
-- If all works, go to [ltiapps.net/test/tc.php](ltiapps.net/test/tc.php) and use the following details to launch:
+- If all works, go to [ltiapps.net/test/tc.php](http://ltiapps.net/test/tc.php) and use the following details to launch:
     - Launch URL: `http://192.168.33.101/launch.php`
     - Consumer key: `examplekey`
     - Consumer secret: `examplesecret`
