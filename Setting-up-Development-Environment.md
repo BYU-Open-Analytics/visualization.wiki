@@ -1,3 +1,4 @@
+# Setting Up
 - Download and install [Vagrant](https://www.vagrantup.com/downloads.html)
 - Extract the visualization_vagrant.zip file
 - In the terminal, cd to that directory, which contains `Vagrantfile` from the extracted zip
@@ -11,3 +12,7 @@
 - The dashboards are accessible at
     - [http://192.168.33.101/dashboard/content_recommender](http://192.168.33.101/dashboard/content_recommender)
     - [http://192.168.33.101/dashboard/student_skills](http://192.168.33.101/dashboard/student_skills)
+
+# Development
+- The project files (this git repository) are available in the `visualization` subdirectory of the directory with your Vagrantfile.
+- Configuration options are specified in the `defaultconfig.php` file in the directory with your Vagrantfile.
