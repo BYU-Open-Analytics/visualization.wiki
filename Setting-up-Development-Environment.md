@@ -8,3 +8,4 @@
     - Consumer key: `examplekey`
     - Consumer secret: `examplesecret`
     - Press "Save Data", then "Launch TP in new window"
+- The dashboards are accessible at
