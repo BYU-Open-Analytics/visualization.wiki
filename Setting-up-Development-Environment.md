@@ -15,6 +15,6 @@
     - [http://192.168.33.101/dashboard/scatterplot_recommender](http://192.168.33.101/dashboard/scatterplot_recommender)
 
 # Development
-- The project files (this git repository) are available in the `visualization` subdirectory of the directory with your Vagrantfile. Vagrant sets up a virtual machine shared folder, which makes it easier to edit files in your normal filesystem but still have the dashboard development server encapsulated in a disposable vm.
+- The project files (this git repository) are available in the `visualization` subdirectory of the directory with your Vagrantfile. Vagrant sets this up as a virtual machine shared folder, which makes it easier to edit files in your normal filesystem but still have the dashboard development server encapsulated in a disposable vm.
 - Configuration options are specified in the `defaultconfig.php` file in the directory with your Vagrantfile. That file is symlinked into the actual dashboard config.php, so that actual configuration isn't stored in the git repository.
 - The default IP address of this box is 192.168.33.101 , which can be changed in `Vagrantfile`.
