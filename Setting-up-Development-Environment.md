@@ -1,7 +1,7 @@
 # Setting Up
-- Download and install [Vagrant](https://www.vagrantup.com/downloads.html)
+- Download and install [Vagrant](https://www.vagrantup.com/downloads.html) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 - Extract the visualization_vagrant.zip file
-- In the terminal, cd to that directory, which contains `Vagrantfile` from the extracted zip
+- In the terminal, `cd` to the extracted zip directory (it should contain a file named `Vagrantfile`)
 - Run `vagrant up` to create the machine, and install the necessary software in it (after the first time, this will simply boot the virtual machine)
 - Run `vagrant ssh` to SSH into the virtual machine
 - If all works, go to [ltiapps.net/test/tc.php](http://ltiapps.net/test/tc.php) and use the following details to launch:
